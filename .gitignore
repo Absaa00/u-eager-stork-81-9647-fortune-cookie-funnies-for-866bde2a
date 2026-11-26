@@ -1,0 +1,10 @@
+# artefacts generated while running this fortune-cookie entry locally
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+entry.txt
+.venv/
+.DS_Store
+*.swp
+*~
